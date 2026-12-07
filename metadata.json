@@ -1,0 +1,6 @@
+{
+  "name": "Kelidon Labs",
+  "description": "Kelidon Labs builds applied AI products where people stay in charge: Runstage for AI agent workflows and Poise for English interview practice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
